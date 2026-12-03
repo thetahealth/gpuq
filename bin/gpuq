@@ -1,0 +1,4 @@
+#!/bin/sh
+# 入口：解析软链后找到同仓库的 gpuq.py（可软链到 /usr/local/bin/gpuq）
+here=$(dirname "$(readlink -f "$0")")
+exec "${GPUQ_PYTHON:-/usr/bin/python3}" "$here/../gpuq.py" "$@"

@@ -1,0 +1,6 @@
+# runtime queue: database, logs, task dirs, config with host names
+data/
+__pycache__/
+*.pyc
+*.bak-*
+*.local.*
